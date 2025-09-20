@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uizard Design</title>
+</head>
+<body>
+    <h1>My Uizard Design</h1>
+    <!-- Embed Uizard Design -->
+    <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="375" height="687" src="https://app.uizard.io/p/1e4b697b/embed" allowfullscreen></iframe>
+</body>
+</html>
